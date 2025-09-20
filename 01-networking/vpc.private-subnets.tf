@@ -7,5 +7,5 @@ resource "aws_subnet" "privates" {
   availability_zone               = var.vpc.private_subnets[count.index].availability_zone
   map_public_ip_on_launch = var.vpc.private_subnets[count.index].map_public_ip_on_launch
 
-  tags = { Name = var.vpc.private_subnets[count.index].name }
+  tags       = merge({ Name = "${var.vpc.name}-${var.vpc.private_subnets[count.index].name}" }, var.tags)
 }
