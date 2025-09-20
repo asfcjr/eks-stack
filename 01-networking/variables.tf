@@ -91,13 +91,13 @@ variable "vpc" {
         cidr_block            = "10.0.0.0/27"
         availability_zone     = "us-east-1a"
         map_public_ip_on_launch = true
-        name                  = "eks-public-subnet-1a"
+        name                  = "eks-vpc-public-subnet-1a"
       },
       {
         cidr_block            = "10.0.0.64/27"
         availability_zone     = "us-east-1b"
         map_public_ip_on_launch = true
-        name                  = "eks-public-subnet-1b"
+        name                  = "eks-vpc-public-subnet-1b"
       }
     ]
     }
