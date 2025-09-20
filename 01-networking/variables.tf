@@ -66,7 +66,7 @@ variable "vpc" {
     nat_gateway_1b = "nat-gateway-1b"
     elastic_ip_nat_gateway_1a = "eip-nat-gateway-1a"
     elastic_ip_nat_gateway_1b = "eip-nat-gateway-1b"
-    public_route_table_name = "eks-public-route-table"
+    public_route_table_name = "public-route-table"
     cidr_block            = "10.0.0.0/24"
     name                  = "eks-vpc"
     internet_gateway_name = "igw"
@@ -76,13 +76,13 @@ variable "vpc" {
         cidr_block            = "10.0.0.32/27"
         availability_zone     = "us-east-1a"
         map_public_ip_on_launch = false
-        name                  = "eks-private-subnet-1a"
+        name                  = "private-1a"
       },
       {
         cidr_block            = "10.0.0.96/27"
         availability_zone     = "us-east-1b"
         map_public_ip_on_launch = false
-        name                  = "eks-private-subnet-1b"
+        name                  = "private-1b"
       }
     ]
 
@@ -91,13 +91,13 @@ variable "vpc" {
         cidr_block            = "10.0.0.0/27"
         availability_zone     = "us-east-1a"
         map_public_ip_on_launch = true
-        name                  = "eks-vpc-public-subnet-1a"
+        name                  = "public-1a"
       },
       {
         cidr_block            = "10.0.0.64/27"
         availability_zone     = "us-east-1b"
         map_public_ip_on_launch = true
-        name                  = "eks-vpc-public-subnet-1b"
+        name                  = "public-1b"
       }
     ]
     }

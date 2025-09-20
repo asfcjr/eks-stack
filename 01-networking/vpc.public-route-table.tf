@@ -6,7 +6,7 @@ resource "aws_route_table" "public" {
     gateway_id = aws_internet_gateway.this.id
   }
 
-  tags = { Name = var.vpc.public_route_table_name }
+  tags       = merge({ Name = "${var.vpc.name}-${var.vpc.public_route_table_name}" }, var.tags)
 }
 
 resource "aws_route_table_association" "this" {
