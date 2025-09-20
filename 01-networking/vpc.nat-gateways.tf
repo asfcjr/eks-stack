@@ -16,4 +16,4 @@ resource "aws_nat_gateway" "us_east_1b" {
 
   tags       = merge({ Name = "${var.vpc.name}-${var.vpc.nat_gateway_1b}" }, var.tags)
   depends_on = [aws_eip.nat_gateway_1b]
-}
+} 
