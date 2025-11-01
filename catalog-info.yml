@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: eks-stack
+  description: An EKS cluster with sample deployments for CSI and Ingress Controller
+  tags:
+    - eks
+    - terraform
+spec:
+  type: service
+  lifecycle: experimental
+  owner: platform-team
